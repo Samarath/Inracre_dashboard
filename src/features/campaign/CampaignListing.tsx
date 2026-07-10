@@ -9,8 +9,8 @@ import {
 } from "lucide-react";
 import Button from "../../components/common/Button";
 import styles from "./CampaignListing.module.scss";
-import user1 from "../../assets/user1.png";
-import user2 from "../../assets/user2.png";
+// import user1 from "../../assets/user1.png";
+// import user2 from "../../assets/user2.png";
 
 // Mock Data
 const mockCampaigns = [
@@ -236,8 +236,8 @@ const CampaignListing = ({
 
               <div className={styles.cell}>
                 <div className={styles.avatars}>
-                  <img src={user1} alt="user" />
-                  <img src={user2} alt="user" />
+                  <img src="https://i.pravatar.cc/150?img=1" alt="Team 1" />
+                  <img src="https://i.pravatar.cc/150?img=2" alt="Team 2" />
                 </div>
               </div>
 
