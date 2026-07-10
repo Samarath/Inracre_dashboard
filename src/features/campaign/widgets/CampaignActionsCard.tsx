@@ -1,6 +1,6 @@
 import styles from "./DashboardWidgets.module.scss";
-// import user1 from "../../../assets/user1.png";
-// import user2 from "../../../assets/user2.png";
+import user1 from "../../../assets/user1.png";
+import user2 from "../../../assets/user2.png";
 
 const CampaignActionsCard = () => {
   return (
@@ -58,9 +58,21 @@ const CampaignActionsCard = () => {
       <div className={styles.teamFooter}>
         <span>Team:</span>
         <div className={styles.avatarGroup}>
-          <img src="https://i.pravatar.cc/150?img=1" alt="Team 1" />
-          <img src="https://i.pravatar.cc/150?img=2" alt="Team 2" />
-          <img src="https://i.pravatar.cc/150?img=3" alt="Team 3" />
+          <img
+            src={user1}
+            style={{ width: "34px", height: "34px", marginLeft: "-10px" }}
+            alt="Team 1"
+          />
+          <img
+            src={user2}
+            style={{ width: "34px", height: "34px", marginLeft: "-10px" }}
+            alt="Team 2"
+          />
+          <img
+            src={user1}
+            style={{ width: "34px", height: "34px", marginLeft: "-10px" }}
+            alt="Team 3"
+          />
         </div>
       </div>
     </div>
