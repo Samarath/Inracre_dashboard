@@ -1,0 +1,134 @@
+.dashboardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  width: 100%;
+}
+
+.toolbar {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+
+  .dropdown {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    outline: none;
+    min-width: 120px;
+  }
+
+  .searchBar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    background: var(--bg-surface);
+    flex-grow: 0;
+    width: 250px;
+
+    input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 0.875rem;
+      color: var(--text-primary);
+    }
+  }
+}
+
+/* --- Macro Grid Layout --- */
+.mainGrid {
+  display: grid;
+  grid-template-columns: 2.3fr 1fr; /* Left column is roughly 70%, Right is 30% */
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bottomSplit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  flex-grow: 1;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  > div:last-child {
+    flex-grow: 1;
+  }
+}
+
+/* --- Shared Widget Card Style --- */
+.widgetCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1.25rem;
+}
+
+//          ----------------------
+
+/* --- Horizontal Stepper Card --- */
+.stepperCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--bg-surface, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--border-radius-md, 8px);
+  padding: 0.85rem 1.5rem;
+  margin-bottom: 1.5rem; /* Pushes the All/Search bar down */
+  overflow-x: auto; /* Keeps it safe on smaller screens */
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+
+  &.active {
+    color: var(--text-primary);
+  }
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: #eef2ff; /* Light blue background for inactive */
+  color: var(--primary-blue); /* Blue icon for inactive */
+
+  &.active {
+    background-color: var(
+      --primary-blue
+    ); /* Solid blue background for active */
+    color: #ffffff; /* White icon for active */
+  }
+}
+
+.separator {
+  color: #cbd5e1; /* Light grey chevron */
+  flex-shrink: 0;
+}

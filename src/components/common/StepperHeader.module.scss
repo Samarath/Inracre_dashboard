@@ -1,0 +1,129 @@
+.stepperCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  margin-bottom: 1.5rem; // Space between the stepper and the main content below it
+}
+
+.stepList {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.stepItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.iconBox {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8e8e8; // Light gray background for inactive
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+
+  &.active {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+  }
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #5e5873;
+  transition: color 0.3s ease;
+
+  &.active {
+    color: #444050;
+    font-weight: 600;
+  }
+}
+
+.separator {
+  color: var(--text-secondary);
+  opacity: 0.4;
+  display: flex;
+  align-items: center;
+}
+
+.stepperCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  margin-bottom: 1.5rem;
+}
+
+.stepList {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.stepItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.iconBox {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Default: Upcoming (Gray) */
+  background-color: #f1f5f9;
+  color: #94a3b8;
+  transition: all 0.3s ease;
+
+  /* Active: Current Step (Solid Blue) */
+  &.active {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+  }
+
+  /* Completed: Previous Steps (Light Blue) */
+  &.completed {
+    background-color: #eaefff;
+    color: var(--primary-blue);
+  }
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+
+  /* Both Active and Completed text should be darker */
+  &.active,
+  &.completed {
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+}
+
+.separator {
+  color: var(--text-secondary);
+  opacity: 0.4;
+  display: flex;
+  align-items: center;
+}

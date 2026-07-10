@@ -1,0 +1,295 @@
+/* --- Shared Widget Card --- */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 0.25rem 0;
+  }
+
+  p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+}
+
+/* Toggle Switch (LinkedIn / Email) */
+.toggleGroup {
+  display: flex;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+
+  button {
+    background: transparent;
+    border: none;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    cursor: pointer;
+
+    &.active {
+      background: #f1f5f9;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    &:first-child {
+      border-right: 1px solid var(--border-color);
+    }
+  }
+}
+
+/* --- 1. Campaign Overview Bar Chart --- */
+.chartContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 180px;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.barColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+
+  .barHeaderInfo {
+    margin-bottom: auto;
+    width: 100%;
+
+    .barLabel {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      white-space: nowrap;
+    }
+    .barValueGroup {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.25rem;
+
+      .barNumber {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+      .barPercent {
+        font-size: 0.65rem;
+        font-weight: 600;
+        padding: 0.1rem 0.3rem;
+        border-radius: 12px;
+        color: #b45309; /* default orangeish */
+        background: #fef3c7;
+      }
+    }
+  }
+
+  .barFill {
+    width: 100%;
+    border-radius: 4px 4px 0 0;
+    transition: height 0.5s ease;
+  }
+}
+
+/* --- 2. Campaign Actions --- */
+.actionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.actionRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .actionLabel {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  .actionValue {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+}
+
+.teamFooter {
+  margin: auto -1.25rem -1.25rem -1.25rem; /* Break out of card padding */
+  padding: 1rem 1.25rem;
+  background-color: #eef2ff;
+  border-radius: 0 0 var(--border-radius-md) var(--border-radius-md);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  span {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .avatarGroup {
+    display: flex;
+
+    img {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #eef2ff;
+      margin-left: -8px;
+
+      &:first-child {
+        margin-left: 0;
+      }
+    }
+  }
+}
+
+/* --- 3. Reply Performance --- */
+.perfRow {
+  margin-bottom: 1.25rem;
+
+  .perfHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+
+    .perfLabel {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .perfValue {
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+  }
+
+  .perfTrack {
+    width: 100%;
+    height: 6px;
+    background-color: #f1f5f9;
+    border-radius: 3px;
+    overflow: hidden;
+
+    .perfFill {
+      height: 100%;
+      border-radius: 3px;
+    }
+  }
+}
+
+/* --- 4. Recent Activity Timeline --- */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.timelineTrack {
+  position: absolute;
+  top: 10px;
+  bottom: 0;
+  left: 11px;
+  width: 2px;
+  background-color: #e2e8f0;
+  z-index: 1;
+}
+
+.timelineItem {
+  position: relative;
+  z-index: 2;
+
+  .timelineIcon {
+    position: absolute;
+    left: -28px;
+    top: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+    &.smallDot {
+      width: 8px;
+      height: 8px;
+      left: -20px;
+      top: 6px;
+      background-color: #94a3b8;
+    }
+  }
+
+  .timelineContent {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+
+    .time {
+      font-size: 0.65rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .author {
+      font-size: 0.75rem;
+      color: #5e5873;
+      a {
+        color: #5e5873;
+        text-decoration: underline;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+.activityLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  text-decoration: none;
+  margin-top: 0.5rem;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

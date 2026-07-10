@@ -1,0 +1,33 @@
+:root {
+  // Typography
+  --font-main: "Montserrat", sans-serif;
+
+  // Light Theme (Default)
+  --bg-main: #f4f7f9;
+  --bg-surface: #ffffff;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+
+  // Reconciled Primary Blue
+  --primary-blue: #3664ee;
+  --primary-blue-hover: #4338ca;
+  --success-green: #10b981;
+  --warning-orange: #f59e0b;
+
+  // Dimensions & Spacing
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --sidebar-width: 260px;
+  --header-height: 70px;
+}
+
+// Dark Theme Overrides
+[data-theme="dark"] {
+  --bg-main: #121212;
+  --bg-surface: #1e1e1e;
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+  --border-color: #374151;
+}

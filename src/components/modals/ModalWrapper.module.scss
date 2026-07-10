@@ -1,0 +1,71 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modalContainer {
+  background-color: var(--bg-surface);
+  border-radius: 5px; /* Matches Figma spec */
+  width: 100%;
+  max-width: 683px; /* Matches exact Figma width */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Crucial: Keeps the header background inside the rounded corners */
+}
+
+.header {
+  display: flex;
+  align-items: center; /* Vertically centers the close button */
+  justify-content: space-between;
+  height: 70px; /* Enforces exact Figma height */
+  padding: 0 1.5rem;
+  background-color: #f8f8f8;
+  border-bottom: 1px solid var(--border-color);
+}
+:global([data-theme="dark"]) .header {
+  background-color: #262626;
+}
+
+.titleArea {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+
+  h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+  }
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--text-secondary);
+  border-radius: 50%; /* Creates the perfect circle */
+  color: var(--text-secondary);
+  background: transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    color: var(--text-primary);
+    border-color: var(--text-primary);
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+}
