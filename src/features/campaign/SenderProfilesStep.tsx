@@ -4,7 +4,7 @@ import { Search, Plus } from "lucide-react";
 import { setStep } from "../../store/campaignWizardSlice";
 import Button from "../../components/common/Button";
 import styles from "./SenderProfilesStep.module.scss";
-import user1 from "../../assets/user1.png";
+// import user1 from "../../assets/user1.png";
 
 const SenderProfilesStep = () => {
   const dispatch = useDispatch();
@@ -93,7 +93,11 @@ const SenderProfilesStep = () => {
             </div>
             <div className={styles.nameCell}>
               <div className={styles.avatar}>
-                <img src={user1} alt="Edgar Jones" />
+                <img
+                  src="https://i.pravatar.cc/150?img=33"
+                  alt="Edgar Jones"
+                  style={{ borderRadius: "50%", width: "100%", height: "auto" }}
+                />
               </div>
               <div className={styles.info}>
                 <strong>Edgar Jones</strong>

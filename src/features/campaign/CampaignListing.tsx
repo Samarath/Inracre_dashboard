@@ -9,8 +9,6 @@ import {
 } from "lucide-react";
 import Button from "../../components/common/Button";
 import styles from "./CampaignListing.module.scss";
-import user1 from "../../assets/user1.png";
-import user2 from "../../assets/user2.png";
 
 // Mock Data
 const mockCampaigns = [
@@ -236,11 +234,17 @@ const CampaignListing = ({
 
               <div className={styles.cell}>
                 <div className={styles.avatars}>
-                  <img src={user1} width={"34px"} alt="Team 1" />
                   <img
-                    src={user2}
-                    width={"34px"}
-                    style={{ marginLeft: "-12px" }}
+                    // Fixed: Wrapped the template literal in curly braces and corrected the backtick placement
+                    src={`https://i.pravatar.cc/150?img=${camp.id}`}
+                    width="34px"
+                    alt="Team 1"
+                    style={{ borderRadius: "50%" }}
+                  />
+                  <img
+                    src="https://i.pravatar.cc/150?img=12"
+                    width="34px"
+                    style={{ marginLeft: "-12px", borderRadius: "50%" }}
                     alt="Team 2"
                   />
                 </div>
